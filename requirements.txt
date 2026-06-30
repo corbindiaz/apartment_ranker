@@ -1,0 +1,6 @@
+numpy
+pandas
+geopy
+streamlit
+folium
+streamlit-folium
